@@ -2,10 +2,14 @@ Linux releases are available in binary and bootstrap forms.
 
 ## Prerequisites
 
-For a full system you will need to install X11:
+For a full system you will need to install X11,
 
 ```shell
+# Debian
 sudo apt-get install xorg libglu1-mesa
+
+# Fedora
+sudo dnf install libXaw libXft mesa-libGLU
 ```
 
 It is also possible to install a minimal system without X11.
@@ -13,7 +17,11 @@ It is also possible to install a minimal system without X11.
 For bootstrap and source releases,
 
 ```shell
+# Debian
 sudo apt-get install xorg-dev libglu1-mesa-dev
+
+# Fedora
+sudo dnf install libXaw-devel libXft-devel mesa-libGLU-devel
 ```
 
 ## Binary installation

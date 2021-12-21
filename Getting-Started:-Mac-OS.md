@@ -1,3 +1,5 @@
+See also [[Getting Started]].
+
 ## Prerequisites
 
 You will need [Xcode](https://developer.apple.com/xcode/), available through the App store, and the command-line developer tools

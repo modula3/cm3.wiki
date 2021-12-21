@@ -1,5 +1,7 @@
 The Windows release can build either with Visual Studio or Mingw.
 
+See also [[Getting Started]].
+
 ## Visual Studio
 
 You will need

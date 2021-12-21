@@ -1,3 +1,5 @@
+See also [[Getting Started]].
+
 ## Prerequisites
 
 The installer requires Python 3, CMake, and a C++ compiler.

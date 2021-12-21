@@ -5,5 +5,5 @@ Things to go here:
 - [compiler and language documentation](https://modula3.github.io/cm3/)
 - [Modula-3 home page](https://modula3.github.io/)
 - [[Getting Started: Linux]]
-- [[Getting Started: Mac OS]]
+- [[Getting Started: macOS]]
 - [[Getting Started: Windows]]

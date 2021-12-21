@@ -12,7 +12,7 @@ PATH=$HOME/cm3/bin:$PATH
 See also
 
 - [[Getting Started: Linux]]
-- [[Getting Started: Mac OS]]
+- [[Getting Started: macOS]]
 - [[Getting Started: Windows]]
 
 

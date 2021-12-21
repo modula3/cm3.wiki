@@ -1,4 +1,4 @@
-Installing on FreeBSD is very similar to installing on [[Linux|Getting Started: Linux]] or [[MacOS|Getting Started: Mac OS]].
+Installing on FreeBSD is very similar to installing on [[Linux|Getting Started: Linux]] or [[MacOS|Getting Started: macOS]].
 
 - Like MacOS, you need to explicitly use GNU tar (`pkg install gtar`).
 - You need to update the FreeBSD system definition `m3-sys/cminstall/src/config-no-install/AMD64_FREEBSD` to not default to `g++`, as in the `sed` command below.

@@ -35,7 +35,9 @@ N.B., `AMD64_LINUX` is not a misprint.  The systems are similar enough that the 
 ```shell
 wget https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
 gtar Jxf cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
-cm3-d5.11.4/scripts/concierge.py install --prefix $HOME/cm3
+mkdir build
+cd build
+../cm3-dist-AMD64_LINUX-d5.11.4/scripts/concierge.py install --prefix $HOME/cm3
 PATH=$HOME/cm3/bin:$PATH
 ```
 
@@ -47,6 +49,8 @@ Specify "all" to build the UI libraries.
 ```shell
 wget https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
 gtar Jxf cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
-cm3-d5.11.4/scripts/concierge.py install --prefix $HOME/cm3 all
+mkdir build
+cd build
+../cm3-dist-AMD64_LINUX-d5.11.4/scripts/concierge.py install --prefix $HOME/cm3 all
 PATH=$HOME/cm3/bin:$PATH
 ```

@@ -7,6 +7,12 @@ cm3-d5.11.4/scripts/concierge.py install --prefix $HOME/cm3
 PATH=$HOME/cm3/bin:$PATH
 ```
 
+See also
+
+- [[Getting Started: Linux]]
+- [[Getting Started: Mac OS]]
+- [[Getting Started: Windows]]
+
 
 ## Introduction
 

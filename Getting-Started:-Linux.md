@@ -1,60 +1,61 @@
-Linux releases are available in binary and bootstrap forms.
-
 ## Prerequisites
 
-For a full system you will need to install X11,
+The installer requires Python 3, CMake, and a C++ compiler.
 
 ```shell
+# Arch
+sudo pacman -S base-devel cmake
+
 # Debian
-sudo apt-get install xorg libglu1-mesa
+sudo apt-get install build-essential cmake python3
 
 # Fedora
-sudo dnf install libXaw libXft mesa-libGLU
+sudo dnf group install "Development Libraries" "Development Tools"
+sudo dnf install cmake
+
+# Gentoo
+sudo emerge cmake
 ```
 
-It is also possible to install a minimal system without X11.
 
-For bootstrap and source releases,
+## Optional prerequisites
+
+To build a full system including the UI libraries, you must install X11 and OpenGL.
 
 ```shell
+# Arch
+sudo pacman -S glu mesa xorg-server-devel
+
 # Debian
-sudo apt-get install xorg-dev libglu1-mesa-dev
+sudo apt-get install libglu1-mesa-dev xorg-dev
 
 # Fedora
 sudo dnf install libXaw-devel libXft-devel mesa-libGLU-devel
+
+# Gentoo
+sudo emerge mesa
 ```
 
-## Binary installation
 
-The binary install is fully self-contained, and can be used in-place.
+## Headless install
+
+The default install doesn't try to build the UI libraries.
 
 ```shell
-cd $HOME
-wget https://github.com/modula3/cm3/releases/download/d5.11.3/cm3-all-AMD64_LINUX-d5.11.3-Linux4.15.0-20211008.tar.gz
-tar zxf cm3-all-AMD64_LINUX-d5.11.3-Linux4.15.0-20211008.tar.gz
-ln -s cm3-all-AMD64_LINUX-d5.11.3-Linux4.15.0-20211008 cm3
+wget https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
+tar Jxf cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
+cm3-d5.11.4/scripts/concierge.py install --prefix $HOME/cm3
 PATH=$HOME/cm3/bin:$PATH
 ```
 
-## Bootstrap installation
 
-Bootstrap builds a minimal compiler from an intermediate form, then builds a full system from source.
+## Full install
+
+Specify "all" to build the UI libraries.
 
 ```shell
-cd $HOME
-mkdir -p cm3/bin
-mkdir work
-cd work
-wget https://github.com/modula3/cm3/releases/download/d5.11.3/cm3-boot-AMD64_LINUX-d5.11.3-20211008.tgz
-tar zxf cm3-boot-AMD64_LINUX-d5.11.3-20211008.tgz
-cd cm3-boot-AMD64_LINUX-d5.11.3-20211008
-make
-cp cm3 $HOME/cm3/bin
+wget https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
+tar Jxf cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
+cm3-d5.11.4/scripts/concierge.py install --prefix $HOME/cm3 all
 PATH=$HOME/cm3/bin:$PATH
-cd $HOME/work
-wget https://github.com/modula3/cm3/archive/refs/tags/d5.11.3.tar.gz
-tar zxf d5.11.3.tar.gz
-cd d5.11.3/scripts/python
-./boot2min.py
-./do-cm3-all.py buildship  # or ./do-cm3-min.py buildship
 ```

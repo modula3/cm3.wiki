@@ -11,6 +11,7 @@ PATH=$HOME/cm3/bin:$PATH
 
 See also
 
+- [[Getting Started: BSD]]
 - [[Getting Started: Linux]]
 - [[Getting Started: macOS]]
 - [[Getting Started: Windows]]

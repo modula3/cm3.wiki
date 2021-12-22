@@ -1,4 +1,7 @@
-See also [[Getting Started]].
+Download the [latest release](https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_LINUX-d5.11.4.tar.xz).  The `AMD64_LINUX` installer works for any 64-bit little-endian Unix.
+
+See [[Getting Started]] for context and background information.
+
 
 ## Prerequisites
 
@@ -10,30 +13,19 @@ xcode-select --install
 
 The [MacPorts project](https://www.macports.org/install.php) has good instructions for setting up a development environment on MacOS.
 
-The installer requires Python 3, CMake, and a C++ compiler.  Also, the distribution is packaged using GNU tar.
+The installer requires Python 3, CMake, and a C++ compiler.  The distribution is packaged using GNU tar.  Via [Homebrew](https://brew.sh/):
 
 ```shell
 brew install cmake gnu-tar
 ```
 
 
-## Optional prerequisites
-
-For a full system you will need to install [X11](https://www.xquartz.org/).  Using [Homebrew](https://brew.sh/):
-
-```shell
-brew install xquartz libxaw libxft
-```
-
-
 ## Headless install
 
-The default install doesn't try to build the UI libraries.
-
-N.B., `AMD64_LINUX` is not a misprint.  The systems are similar enough that the 64-bit Linux distribution can be used to install on MacOS, so there is no separate MacOS download.
+The default install builds a "headless" system, not including any of the UI libraries or X11 applications.
 
 ```shell
-wget https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
+curl -LO https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
 gtar Jxf cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
 mkdir build
 cd build
@@ -41,16 +33,33 @@ cd build
 PATH=$HOME/cm3/bin:$PATH
 ```
 
+The `build` directory above is used as a scratch space for building the bootstrap compiler.  It can be safely deleted.
+
 
 ## Full install
 
-Specify "all" to build the UI libraries.
+Specify `all` to build a full system including the UI libraries and X11 applications.  You will need to install X11 development libraries.
 
 ```shell
-wget https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
+brew install xquartz libxaw libxft
+```
+
+```shell
+curl -LO https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
 gtar Jxf cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
 mkdir build
 cd build
 ../cm3-dist-AMD64_LINUX-d5.11.4/scripts/concierge.py install --prefix $HOME/cm3 all
 PATH=$HOME/cm3/bin:$PATH
 ```
+
+It is safe to delete the `build` directory.
+
+
+## Next Steps
+
+- Try the [tutorial](https://modula3.github.io/cm3/tutorial/m3/m3_toc.html).
+- Review the CM3 [documentation](https://modula3.github.io/cm3/), in particular:
+  - [interface documentation](https://modula3.github.io/cm3/help/interfaces.html) for the included libraries, and
+  - historical Modula-3 [books and papers](https://modula3.github.io/cm3/help/bib.html).
+- Visit the Modula-3 [homepage](https://modula3.github.io/).

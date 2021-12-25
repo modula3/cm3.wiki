@@ -1,4 +1,6 @@
-See also [[Getting Started]].
+Download the [latest release](https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_LINUX-d5.11.4.tar.xz).  The `AMD64_LINUX` installer works for any 64-bit little-endian Unix.
+
+See [[Getting Started]] for context and background information.
 
 ## Prerequisites
 
@@ -44,9 +46,11 @@ sudo emerge mesa
 The default install doesn't try to build the UI libraries.
 
 ```shell
-wget https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
-tar Jxf cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
-cm3-d5.11.4/scripts/concierge.py install --prefix $HOME/cm3
+curl -LO https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
+tar xf cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
+mkdir build
+cd build
+../cm3-dist-AMD64_LINUX-d5.11.4/scripts/concierge.py install --prefix $HOME/cm3
 PATH=$HOME/cm3/bin:$PATH
 ```
 
@@ -56,8 +60,10 @@ PATH=$HOME/cm3/bin:$PATH
 Specify "all" to build the UI libraries.
 
 ```shell
-wget https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
-tar Jxf cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
-cm3-d5.11.4/scripts/concierge.py install --prefix $HOME/cm3 all
+curl -LO https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
+tar xf cm3-dist-AMD64_LINUX-d5.11.4.tar.xz
+mkdir build
+cd build
+../cm3-dist-AMD64_LINUX-d5.11.4/scripts/concierge.py install --prefix $HOME/cm3 all
 PATH=$HOME/cm3/bin:$PATH
 ```

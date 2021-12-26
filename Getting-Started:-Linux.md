@@ -67,3 +67,13 @@ cd build
 ../cm3-dist-AMD64_LINUX-d5.11.4/scripts/concierge.py install --prefix $HOME/cm3 all
 PATH=$HOME/cm3/bin:$PATH
 ```
+
+
+## Next Steps
+
+- Try the [tutorial](https://modula3.github.io/cm3/tutorial/m3/m3_toc.html).
+- There is a directory of examples included in the download.  Also available [online](https://github.com/modula3/cm3/tree/master/examples).
+- Review the CM3 [documentation](https://modula3.github.io/cm3/), in particular:
+  - [interface documentation](https://modula3.github.io/cm3/help/interfaces.html) for the included libraries, and
+  - historical Modula-3 [books and papers](https://modula3.github.io/cm3/help/bib.html).
+- Visit the Modula-3 [homepage](https://modula3.github.io/).

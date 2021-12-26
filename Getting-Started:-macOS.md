@@ -59,6 +59,7 @@ It is safe to delete the `build` directory.
 ## Next Steps
 
 - Try the [tutorial](https://modula3.github.io/cm3/tutorial/m3/m3_toc.html).
+- There is a directory of examples included in the download.  Also available [online](https://github.com/modula3/cm3/tree/master/examples).
 - Review the CM3 [documentation](https://modula3.github.io/cm3/), in particular:
   - [interface documentation](https://modula3.github.io/cm3/help/interfaces.html) for the included libraries, and
   - historical Modula-3 [books and papers](https://modula3.github.io/cm3/help/bib.html).

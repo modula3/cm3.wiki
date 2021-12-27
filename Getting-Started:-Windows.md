@@ -23,7 +23,7 @@ If this is not clear, please refer to Microsoft's documentation on command-line 
 Once you have the command-line, you will need to create a scratch directory to use in building the bootstrap compiler.  Having setup everything, the install script can now run.
 
 ```cmd
-wget https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_NT-d5.11.4.7z
+curl -LO https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_NT-d5.11.4.7z
 7z x cm3-dist-AMD64_NT-d5.11.4.7z
 mkdir build
 cd build
@@ -49,7 +49,7 @@ pacman -S base-devel mingw-w64-x86_64-cmake mingw-w64-x86_64-ninja mingw-w64-x86
 Then continue with the `MSYS MinGW 64-bit` command prompt.  (MinGW 32-bit does not yet work.)
 
 ```cmd
-wget https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_NT-d5.11.4.7z
+curl -LO https://github.com/modula3/cm3/releases/download/d5.11.4/cm3-dist-AMD64_NT-d5.11.4.7z
 7z x cm3-dist-AMD64_NT-d5.11.4.7z
 mkdir build
 cd build

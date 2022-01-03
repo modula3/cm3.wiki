@@ -40,6 +40,10 @@ sudo dnf install libXaw-devel libXft-devel mesa-libGLU-devel
 sudo emerge mesa
 ```
 
+## AARCH64
+
+The installer sometimes fails to correctly identify AARCH64 systems.  If this is causing you problems, try adding `--target ARM64_LINUX` to the install command.  For more information see https://github.com/modula3/cm3/wiki/Getting-Started#targets
+
 
 ## Headless install
 

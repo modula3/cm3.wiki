@@ -53,6 +53,19 @@ cm3 is expected to work on 32- or 64-bit Windows (with or without Mingw), and on
 For untested platforms, try the most similar distribution, i.e., AMD64_LINUX for FreeBSD.
 
 
+## Targets
+
+CM3 does not always succeed in correctly identifying the target system.  Sometimes this is because systems are ambiguous, such as with the myriad of possibilities available on Windows, and sometimes this is just a bug.
+
+If CM3 is failing to detect your system, you can try helping the script along by adding the `--target` option to the install command, i.e.,
+
+```shell
+../cm3-dist-AMD64_LINUX-5.11.4/scripts/concierge.py install --target ARM64_LINUX --prefix $HOME/cm3
+```
+
+See here for a list of potential target names https://github.com/modula3/cm3/tree/master/m3-sys/cminstall/src/config-no-install
+
+
 ## Legacy Platforms
 
 cm3 continues to support a variety of historically important systems, but the bootstrap compiler and associated source distribution are not tested on any of these systems for lack of availability.  If you have one of these systems, you are probably better served by checking out the source and performing an upgrade.
